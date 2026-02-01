@@ -1,0 +1,115 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  color: white;
+}
+
+header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* Sections */
+section {
+  background: white;
+  width: 80%;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Section Title */
+section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #764ba2;
+}
+
+/* About text */
+section p {
+  text-align: center;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* Skills */
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+}
+
+ul li {
+  background: #764ba2;
+  color: white;
+  padding: 10px 20px;
+  margin: 8px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* Projects */
+#projects p {
+  text-align: center;
+  padding: 8px;
+  font-weight: 500;
+}
+
+/* Contact */
+#contact p {
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: white;
+  margin-top: 20px;
+}
+
+/* Hover effect */
+section:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 28px;
+  }
+
+  section {
+    width: 90%;
+    padding: 20px;
+  }
+}
+
